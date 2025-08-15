@@ -1,0 +1,149 @@
+<main class="main-homepage">
+  <section class="featured-section" [@slideInFromLeft]>
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <div class="featured-image-wrapper">
+            <img [src]="mainPost.image" [alt]="mainPost.title" class="img-fluid">
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="featured-content-area">
+            <span class="featured-category">{{ mainPost.category }}</span>
+            <h1 class="featured-heading">{{ mainPost.title }}</h1>
+            <p class="featured-text">{{ mainPost.description }}</p>
+            <span class="featured-byline">BY {{ mainPost.author }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-cards-section py-5" [@staggerItems]>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6" *ngFor="let item of firstCardGroup; trackBy: trackByItemId">
+          <div class="content-item article-card h-100">
+            <div class="item-image-wrapper">
+              <img [src]="item.image" [alt]="item.title" class="card-img-top">
+            </div>
+            <div class="card-body">
+              <span class="item-category">{{ item.category }}</span>
+              <h3 class="item-heading">{{ item.title }}</h3>
+              <span class="item-byline">BY {{ item.author }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-cards-section py-5" [@staggerItems]>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6" *ngFor="let item of secondCardGroup; trackBy: trackByItemId">
+          <div class="content-item article-card h-100">
+            <div class="item-image-wrapper">
+              <img [src]="item.image" [alt]="item.title" class="card-img-top">
+            </div>
+            <div class="card-body">
+              <span class="item-category">{{ item.category }}</span>
+              <h3 class="item-heading">{{ item.title }}</h3>
+              <span class="item-byline">BY {{ item.author }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-cards-section py-5" [@staggerItems]>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6" *ngFor="let item of firstQuadGroup; trackBy: trackByItemId">
+          <div class="content-item article-card h-100">
+            <div class="item-image-wrapper">
+              <img [src]="item.image" [alt]="item.title" class="card-img-top">
+            </div>
+            <div class="card-body">
+              <span class="item-category">{{ item.category }}</span>
+              <h3 class="item-heading">{{ item.title }}</h3>
+              <span class="item-byline">BY {{ item.author }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-cards-section py-5" [@staggerItems]>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6" *ngFor="let item of secondQuadGroup; trackBy: trackByItemId">
+          <div class="content-item article-card h-100">
+            <div class="item-image-wrapper">
+              <img [src]="item.image" [alt]="item.title" class="card-img-top">
+            </div>
+            <div class="card-body">
+              <span class="item-category">{{ item.category }}</span>
+              <h3 class="item-heading">{{ item.title }}</h3>
+              <span class="item-byline">BY {{ item.author }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="action-section py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center">
+          <button class="action-button-outline" routerLink="/latest-posts">
+            VIEW ALL LATEST POSTS
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="featured-cards-section py-5" [@staggerItems]>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6" *ngFor="let item of firstDuoGroup; trackBy: trackByItemId">
+          <div class="content-item featured-article-card h-100">
+            <div class="item-image-wrapper">
+              <img [src]="item.image" [alt]="item.title" class="card-img-top">
+            </div>
+            <div class="card-body">
+              <span class="item-category">{{ item.category }}</span>
+              <h3 class="item-heading">{{ item.title }}</h3>
+              <p class="item-description">{{ item.description }}</p>
+              <span class="item-byline">BY {{ item.author }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="featured-cards-section py-5" [@staggerItems]>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6" *ngFor="let item of secondDuoGroup; trackBy: trackByItemId">
+          <div class="content-item featured-article-card h-100">
+            <div class="item-image-wrapper">
+              <img [src]="item.image" [alt]="item.title" class="card-img-top">
+            </div>
+            <div class="card-body">
+              <span class="item-category">{{ item.category }}</span>
+              <h3 class="item-heading">{{ item.title }}</h3>
+              <p class="item-description">{{ item.description }}</p>
+              <span class="item-byline">BY {{ item.author }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>

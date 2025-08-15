@@ -1,0 +1,9 @@
+version: '3.8'
+services:
+  angular-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "80:80"  # Map host port 80 to container port 80 (adjust if needed)
+    # If your Dockerfile exposes a different port, change it here as well.
